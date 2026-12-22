@@ -1,0 +1,12 @@
+{
+  "sites": [
+    {
+      "name": "Example",
+      "url": "https://example.com"
+    },
+    {
+      "name": "Python",
+      "url": "https://www.python.org"
+    }
+  ]
+}
