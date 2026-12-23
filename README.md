@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Uptime Monitor
 
 A dependency-free Python command-line tool that checks websites concurrently, records each result locally, and reports uptime and average response time.
@@ -66,3 +67,6 @@ python -m unittest discover -s tests -v
 - Add email or Discord alerts after consecutive failed checks.
 - Add SQLite storage and a small Flask dashboard.
 - Schedule `check` through Windows Task Scheduler or GitHub Actions.
+=======
+# uptime-monitor
+>>>>>>> origin/main
